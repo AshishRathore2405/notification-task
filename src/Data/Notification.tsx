@@ -1,0 +1,60 @@
+import { type Notification } from "../types/notification";
+
+export const notifications: Notification[] = [
+  {
+    id: 1,
+    title: "Production Deployment",
+    description: "Deployment scheduled tonight at 10 PM.",
+    priority: "High",
+    status: "Pending",
+    createdBy: "Harsh",
+    assignedTo: ["Rahul", "Sneha"],
+    createdAt: "2026-06-30T10:30:00Z",
+    dueDate: "2026-06-30T22:00:00Z",
+  },
+  {
+    id: 2,
+    title: "Database Migration",
+    description: "Database migration scheduled this evening.",
+    priority: "Medium",
+    status: "Acknowledged",
+    createdBy: "Amit",
+    assignedTo: ["Rahul"],
+    createdAt: "2026-06-29T09:00:00Z",
+    dueDate: "2026-06-30T18:00:00Z",
+  },
+  {
+    id: 3,
+    title: "Security Patch",
+    description: "Apply the latest security patch to production servers.",
+    priority: "High",
+    status: "In Progress",
+    createdBy: "Sneha",
+    assignedTo: ["Aman", "Riya"],
+    createdAt: "2026-06-28T08:15:00Z",
+    dueDate: "2026-07-01T12:00:00Z",
+  },
+  {
+    id: 4,
+    title: "API Documentation",
+    description: "Update API documentation for the new release.",
+    priority: "Low",
+    status: "Completed",
+    createdBy: "Harsh",
+    assignedTo: ["Sneha"],
+    createdAt: "2026-06-27T11:45:00Z",
+  },
+  {
+    id: 5,
+    title: "UI Bug Fixes",
+    description: "Resolve responsive layout issues on the dashboard.",
+    priority: "Medium",
+    status: "Pending",
+    createdBy: "Riya",
+    assignedTo: ["Rahul", "Aman"],
+    createdAt: "2026-06-26T10:20:00Z",
+    dueDate: "2026-06-30T17:00:00Z",
+  },
+];
+
+export const teammates = ["Rahul", "Sneha", "Aman", "Riya"];
